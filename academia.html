@@ -1,124 +1,143 @@
 <!DOCTYPE html>
 <html lang="pt-PT" class="scroll-smooth">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Vegadlyra — Agente Local Offline &amp; Agentes de IA para o Teu Negócio</title>
-<meta name="description" content="Agente de IA local que corre no teu computador, sem internet, sem subscrições e sem placa gráfica. Serviços de instalação OpenCode + OpenRouter e pacotes de atualização para negócios locais da Costa da Caparica." />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vegadlyra — Agente Local Offline, IA para Negócios & Academia Digital</title>
+  <meta name="description" content="Agente de IA local que corre no teu computador, sem internet, sem subscrições. Instalação OpenCode + OpenRouter, pacotes Academia para negócios da Costa da Caparica, agentes especializados. Entrega em mão ou USB." />
 
-<!-- Favicon & App Icons -->
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="icon" type="image/x-icon" href="/favicon.ico" />
-<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
-<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png" />
-<link rel="apple-touch-icon" href="/favicon-512.png" />
-<link rel="manifest" href="/manifest.json" />
+  <!-- Favicon & App Icons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png" />
+  <link rel="apple-touch-icon" href="/favicon-512.png" />
+  <link rel="manifest" href="/manifest.json" />
 
-<!-- Open Graph / Social Sharing -->
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Vegadlyra — Agente Local Offline & Agentes de IA para o Teu Negócio" />
-<meta property="og:description" content="Agente de IA local que corre no teu computador, sem internet, sem subscrições e sem placa gráfica. Serviços de instalação OpenCode + OpenRouter e pacotes de atualização para negócios locais da Costa da Caparica." />
-<meta property="og:image" content="https://vegadlyra.github.io/preview.png" />
-<meta property="og:url" content="https://vegadlyra.github.io/academia.html" />
-<meta property="og:locale" content="pt_PT" />
-<meta property="og:site_name" content="Vegadlyra" />
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Vegadlyra — Agente Local Offline & Agentes de IA para o Teu Negócio" />
+  <meta property="og:description" content="Agente de IA local que corre no teu computador, sem internet, sem subscrições e sem placa gráfica. Serviços de instalação OpenCode + OpenRouter e pacotes de atualização para negócios locais da Costa da Caparica." />
+  <meta property="og:image" content="https://vegadlyra.github.io/preview.png" />
+  <meta property="og:url" content="https://vegadlyra.github.io/academia.html" />
+  <meta property="og:locale" content="pt_PT" />
+  <meta property="og:site_name" content="Vegadlyra" />
 
-<!-- Twitter Card -->
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Vegadlyra — Agente Local Offline & Agentes de IA para o Teu Negócio" />
-<meta name="twitter:description" content="Agente de IA local que corre no teu computador, sem internet, sem subscrições e sem placa gráfica. Serviços de instalação OpenCode + OpenRouter e pacotes de atualização para negócios locais da Costa da Caparica." />
-<meta name="twitter:image" content="https://vegadlyra.github.io/preview.png" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vegadlyra — Agente Local Offline & Agentes de IA para o Teu Negócio" />
+  <meta name="twitter:description" content="Agente de IA local que corre no teu computador, sem internet, sem subscrições e sem placa gráfica. Serviços de instalação OpenCode + OpenRouter e pacotes de atualização para negócios locais da Costa da Caparica." />
+  <meta name="twitter:image" content="https://vegadlyra.github.io/preview.png" />
 
-<!-- Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
-<!-- Tailwind CSS via CDN -->
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://cdn.jsdelivr.net/npm/lucide@latest"></script>
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest"></script>
 
-<style>
-  :root {
-    --font-display: 'Outfit', sans-serif;
-    --font-body: 'Plus Jakarta Sans', sans-serif;
-    --color-ocean-950: #061426;
-    --color-ocean-900: #0B223D;
-    --color-ocean-800: #10375C;
-    --color-ocean-600: #0284C7;
-    --color-ocean-500: #0EA5E9;
-    --color-aqua-500: #14B8A6;
-    --color-sand-500: #F59E0B;
-    --color-sand-100: #FEF3C7;
-    --color-sand-50: #FFFBEB;
-    --color-whatsapp: #25D366;
-    --color-emerald-50: #ECFDF5;
-    --color-sky-50: #F0F9FF;
-  }
+  <style>
+    :root {
+      --font-display: 'Outfit', sans-serif;
+      --font-body: 'Plus Jakarta Sans', sans-serif;
+      --color-ocean-950: #061426;
+      --color-ocean-900: #0B223D;
+      --color-ocean-800: #10375C;
+      --color-ocean-600: #0284C7;
+      --color-ocean-500: #0EA5E9;
+      --color-aqua-500: #14B8A6;
+      --color-sand-500: #F59E0B;
+      --color-sand-100: #FEF3C7;
+      --color-sand-50: #FFFBEB;
+      --color-whatsapp: #25D366;
+      --color-emerald-50: #ECFDF5;
+      --color-sky-50: #F0F9FF;
+    }
 
-  body {
-    font-family: var(--font-body);
-    background-color: #FAFCFE;
-    color: #1E293B;
-    overflow-x: hidden;
-  }
+    body {
+      font-family: var(--font-body);
+      background-color: #FAFCFE;
+      color: #1E293B;
+      overflow-x: hidden;
+    }
 
-  .font-display {
-    font-family: var(--font-display);
-  }
+    .font-display {
+      font-family: var(--font-display);
+    }
 
-  /* Glassmorphism */
-  .glass-panel {
-    background: rgba(255, 255, 255, 0.85);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(226, 232, 240, 0.8);
-  }
+    /* Glassmorphism */
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(226, 232, 240, 0.8);
+    }
 
-  .glass-dark {
-    background: rgba(11, 34, 61, 0.88);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-  }
+    .glass-dark {
+      background: rgba(11, 34, 61, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
 
-  /* Wave pattern */
-  .wave-pattern {
-    background-image: radial-gradient(#0ea5e9 0.75px, transparent 0.75px), radial-gradient(#0ea5e9 0.75px, #fafcfe 0.75px);
-    background-size: 30px 30px;
-    background-position: 0 0, 15px 15px;
-    opacity: 0.12;
-  }
+    .badge-pulse::after {
+      content: '';
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      background: inherit;
+      border-radius: inherit;
+      animation: pulse-ring 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+      z-index: -1;
+    }
 
-  .badge-pulse::after {
-    content: '';
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    background: inherit;
-    border-radius: inherit;
-    animation: pulse-ring 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
-    z-index: -1;
-  }
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); opacity: 0.8; }
+      50% { transform: scale(1.3); opacity: 0; }
+      100% { transform: scale(1.3); opacity: 0; }
+    }
 
-  @keyframes pulse-ring {
-    0% { transform: scale(0.95); opacity: 0.8; }
-    50% { transform: scale(1.3); opacity: 0; }
-    100% { transform: scale(1.3); opacity: 0; }
-  }
+    .wave-pattern {
+      background-image: radial-gradient(#0ea5e9 0.75px, transparent 0.75px), radial-gradient(#0ea5e9 0.75px, #fafcfe 0.75px);
+      background-size: 30px 30px;
+      background-position: 0 0, 15px 15px;
+      opacity: 0.12;
+    }
 
-  .pill-outline {
-    border: 1px solid #E2E8F0;
-  }
+    .tab-btn.active {
+      background: #0284C7;
+      color: #ffffff;
+      box-shadow: 0 4px 14px -2px rgba(2, 132, 199, 0.4);
+    }
 
-  .pill-outline:hover {
-    background: #F8FAFC;
-    color: #0F172A;
-    border-color: #0284C7;
-  }
-</style>
+    .tab-btn:not(.active) {
+      background: #FFFFFF;
+      color: #475569;
+      border: 1px solid #E2E8F0;
+    }
+    .tab-btn:not(.active):hover {
+      background: #F8FAFC;
+      color: #0F172A;
+    }
+
+    details[open] summary .faq-icon {
+      transform: rotate(180deg);
+    }
+
+    .pill-outline {
+      border: 1px solid #E2E8F0;
+    }
+
+    .pill-outline:hover {
+      background: #F8FAFC;
+      color: #0F172A;
+      border-color: #0284C7;
+    }
+  </style>
 </head>
 <body class="selection:bg-sky-500 selection:text-white">
 
@@ -134,6 +153,8 @@
   <!-- Header / Navigation -->
   <header class="sticky top-0 z-40 glass-panel border-b border-slate-200/80 transition-all duration-300">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
       <a href="#" class="flex items-center gap-3 group">
         <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-sky-600 via-teal-500 to-amber-400 flex items-center justify-center text-white shadow-md shadow-sky-500/20 group-hover:scale-105 transition-transform duration-300">
           <i data-lucide="zap" class="w-5 h-5 stroke-[2.2]"></i>
@@ -147,14 +168,17 @@
         </div>
       </a>
 
+      <!-- Desktop Nav -->
       <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
-        <a href="#servicos" class="hover:text-sky-600 transition-colors">Serviços</a>
+        <a href="#academia" class="hover:text-sky-600 transition-colors">Academia</a>
         <a href="#agentes" class="hover:text-sky-600 transition-colors">Agentes</a>
-        <a href="#planos" class="hover:text-sky-600 transition-colors">Planos</a>
+        <a href="#opencode" class="hover:text-sky-600 transition-colors">OpenCode + OpenRouter</a>
         <a href="#processo" class="hover:text-sky-600 transition-colors">Como Funciona</a>
+        <a href="#faq" class="hover:text-sky-600 transition-colors">Perguntas</a>
         <a href="#contacto" class="hover:text-sky-600 transition-colors">Contacto</a>
       </nav>
 
+      <!-- CTA Nav Button -->
       <div class="flex items-center gap-3">
         <a href="https://wa.me/351930448512?text=Ol%C3%A1%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20Academia%20Vegadlyra." target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20ba5a] text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-lg shadow-emerald-500/25 transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]">
           <i data-lucide="message-circle" class="w-4 h-4 fill-current"></i>
@@ -208,7 +232,7 @@
           </div>
 
           <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-            <a href="#planos" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-base px-7 py-4 rounded-2xl shadow-xl shadow-emerald-500/25 transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]">
+            <a href="#academia" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-base px-7 py-4 rounded-2xl shadow-xl shadow-emerald-500/25 transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]">
               <i data-lucide="message-circle" class="w-5 h-5 fill-current"></i>
               <span>Fale connosco pelo WhatsApp</span>
             </a>
@@ -282,8 +306,176 @@
     </div>
   </section>
 
-  <!-- Pacotes Academia -->
-  <section id="planos" class="py-20 md:py-28 bg-slate-100/60 border-t border-slate-200 relative">
+  <!-- Problem & Solution: O Desafio dos Negócios Locais -->
+  <section class="py-16 md:py-24 bg-slate-100/70 border-y border-slate-200/80 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+        <span class="text-xs font-bold tracking-wider uppercase text-sky-700 bg-sky-100 px-3 py-1 rounded-full">Diagnóstico Local</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          A Costa da Caparica mudou. <br class="hidden sm:inline" />O seu negócio acompanhou a evolução?
+        </h2>
+        <p class="text-base text-slate-600">
+          Mais de 80% dos clientes e turistas pesquisam no telemóvel antes de entrar num espaço. Se não estiver no topo com uma imagem moderna, eles vão para o concorrente ao lado.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        
+        <!-- Red Card: O Negócio Sem Upgrade -->
+        <div class="bg-white rounded-3xl p-8 border border-red-200 shadow-sm relative overflow-hidden">
+          <div class="absolute top-0 left-0 right-0 h-1.5 bg-red-400"></div>
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-2xl bg-red-100 text-red-600 flex items-center justify-center font-bold">
+              <i data-lucide="x" class="w-5 h-5 stroke-[3]"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Sem Presença Digital Atualizada</h3>
+              <p class="text-xs text-red-600 font-semibold">Invisível para turistas e clientes locais</p>
+            </div>
+          </div>
+          
+          <ul class="space-y-4 text-sm text-slate-600">
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-x" class="w-5 h-5 text-red-500 shrink-0 mt-0.5"></i>
+              <span>Perfil do Google Maps incompleto ou sem avaliações recentes</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-x" class="w-5 h-5 text-red-500 shrink-0 mt-0.5"></i>
+              <span>Sem website ou com página lenta que não funciona no telemóvel</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-x" class="w-5 h-5 text-red-500 shrink-0 mt-0.5"></i>
+              <span>Menus em PDF ilegíveis ou preçários desatualizados</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-x" class="w-5 h-5 text-red-500 shrink-0 mt-0.5"></i>
+              <span>Dependência total de plataformas com comissões elevadas</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-x" class="w-5 h-5 text-red-500 shrink-0 mt-0.5"></i>
+              <span>Mensagens e chamadas perdidas em horas de ponta</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Green Card: O Negócio com Vegadlyra -->
+        <div class="bg-gradient-to-br from-white to-sky-50/50 rounded-3xl p-8 border-2 border-sky-500 shadow-xl shadow-sky-500/10 relative overflow-hidden">
+          <div class="absolute top-0 left-0 right-0 h-2 bg-gradient-to-r from-sky-500 via-teal-500 to-emerald-400"></div>
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold">
+              <i data-lucide="check" class="w-5 h-5 stroke-[3]"></i>
+            </div>
+            <div>
+              <h3 class="font-display font-bold text-lg text-slate-900">Com a Vegadlyra</h3>
+              <p class="text-xs text-emerald-700 font-semibold">Máxima visibilidade, automação e controlo total</p>
+            </div>
+          </div>
+          
+          <ul class="space-y-4 text-sm text-slate-700 font-medium">
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-check-big" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Agente de IA local no teu PC — offline, privado, sem mensalidades</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-check-big" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Instalação presencial na Caparica (café, tua loja, tua casa)</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-check-big" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Automatiza emails, relatórios, organização, planeamento</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-check-big" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Tu mandas: modo SEGURO, só leitura até autorizares</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <i data-lucide="circle-check-big" class="w-5 h-5 text-emerald-500 shrink-0 mt-0.5"></i>
+              <span>Suporte real por WhatsApp, sem fidelização</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Core Offerings: As 3 Frentes da Vegadlyra -->
+  <section id="academia" class="py-20 md:py-28 relative bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+        <span class="text-xs font-bold tracking-wider uppercase text-teal-700 bg-teal-100 px-3 py-1 rounded-full">Três Frentes, Um Objetivo</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Tudo o que precisas para modernizar com IA local
+        </h2>
+        <p class="text-base text-slate-600">
+          Escolhe o que faz sentido para ti. Academia (offline total), Agentes especializados ou OpenCode + OpenRouter (cloud gratuita).
+        </p>
+      </div>
+
+      <!-- 3 Pillars Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Pillar 1: Academia Vegadlyra -->
+        <div class="bg-gradient-to-br from-white to-sky-50/50 rounded-3xl p-7 sm:p-8 border-2 border-sky-500 shadow-xl shadow-sky-500/10 flex flex-col justify-between group">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-sky-500 to-teal-500 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <i data-lucide="graduation-cap" class="w-6 h-6 text-white"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">1. Academia Vegadlyra</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Agente 100% offline no teu PC (Ollama + Flask). Instalação presencial, modo SEGURO, entrega em mão ou USB. Sem internet, sem subscrições, sem GPU.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-sky-200/60 mt-6 flex items-center gap-2 text-xs font-bold text-sky-600">
+            <span>Pacotes: 25€ / 60€ / 150€ + IVA</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+        <!-- Pillar 2: Agentes Especializados -->
+        <div class="bg-slate-50 hover:bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 hover:border-amber-300 hover:shadow-xl transition-all duration-300 group flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">2. Agentes Especializados</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Agente Local (offline geral), Deep Research (pesquisa web com relatórios PDF), Agentes Personalizados (à medida do teu negócio).
+            </p>
+          </div>
+          <div class="pt-6 border-t border-slate-200/60 mt-6 flex items-center gap-2 text-xs font-bold text-amber-600">
+            <span>Instalação incluída na Academia</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+        <!-- Pillar 3: OpenCode + OpenRouter -->
+        <div class="bg-slate-50 hover:bg-white rounded-3xl p-7 sm:p-8 border border-slate-200/80 hover:border-emerald-300 hover:shadow-xl transition-all duration-300 group flex flex-col justify-between">
+          <div class="space-y-4">
+            <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center group-hover:scale-110 transition-transform">
+              <i data-lucide="terminal" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-slate-900">3. OpenCode + OpenRouter</h3>
+            <p class="text-sm text-slate-600 leading-relaxed">
+              Instalação do OpenCode desktop + API OpenRouter (plano grátis ~50 pedidos/dia). Precisa internet. Ideal para código, automação, agentes cloud.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-slate-200/60 mt-6 flex items-center gap-2 text-xs font-bold text-emerald-600">
+            <span>Pacotes: 30€ / 50€ / 75€ + IVA</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Pacotes Academia Vegadlyra -->
+  <section id="academia" class="py-20 md:py-28 bg-slate-100/60 border-t border-slate-200 relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
         <span class="text-xs font-bold tracking-wider uppercase text-sky-700 bg-sky-100 px-3 py-1 rounded-full">Pacotes Academia</span>
@@ -374,6 +566,7 @@
             </a>
           </div>
         </div>
+
       </div>
 
       <p class="text-xs text-slate-500 font-medium text-center mt-8">
@@ -382,13 +575,112 @@
     </div>
   </section>
 
-  <!-- Instalação OpenCode + OpenRouter -->
-  <section id="servicos" class="py-20 md:py-28 bg-white border-t border-slate-200 relative">
+  <!-- Agentes Disponíveis -->
+  <section id="agentes" class="py-20 md:py-28 bg-slate-100/60 border-t border-slate-200 relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-        <span class="text-xs font-bold tracking-wider uppercase text-teal-700 bg-teal-100 px-3 py-1 rounded-full">Instalação Agente Local</span>
+        <span class="text-xs font-bold tracking-wider uppercase text-teal-700 bg-teal-100 px-3 py-1 rounded-full">Agentes Disponíveis</span>
         <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-          Queres um Agente como eu no Teu PC?
+          Que Agentes Posso Instalar para Ti?
+        </h2>
+        <p class="text-base text-slate-600">
+          Para além da Academia, posso instalar agentes especializados no teu computador, conforme as tuas necessidades.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
+        <!-- Agente Local -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col min-h-[560px]">
+          <div class="flex-1 flex flex-col">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-sky-50/50 text-sky-600 flex items-center justify-center"><i data-lucide="cpu" class="w-5 h-5"></i></div>
+              <h3 class="font-display font-bold text-xl text-slate-900">Agente Local</h3>
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed mb-4">O agente geral para tarefas do teu PC: criar ficheiros, editar código, listar pastas, diagnosticar projetos e executar comandos autorizados.</p>
+            <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 flex-1 flex flex-col justify-start space-y-4 mt-2">
+              <div class="flex items-center gap-2.5 text-sm text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 flex-shrink-0 mt-0.5"></span>
+                <span>Só leitura até ativares</span>
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 flex-shrink-0 mt-0.5"></span>
+                <span>Cada ação pede aprovação</span>
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-slate-700">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 flex-shrink-0 mt-0.5"></span>
+                <span>Funciona offline</span>
+              </div>
+            </div>
+          </div>
+          <div class="pt-4 mt-auto">
+            <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 rounded-2xl transition-all">
+              <span>Pedir Instalação</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Deep Research -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col min-h-[560px]">
+          <div class="flex-1 flex flex-col">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-amber-50/20 text-amber-600 flex items-center justify-center"><i data-lucide="search" class="w-5 h-5"></i></div>
+              <h3 class="font-display font-bold text-xl text-slate-900">Deep Research Agent</h3>
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed mb-4">Pesquisa qualquer tema na web, cruza fontes e gera um relatório completo (.md e .pdf) com citações. Ideal para estudos de mercado e relatórios.</p>
+            <div class="bg-amber-50 p-5 rounded-xl border border-amber-100 flex-1 flex flex-col justify-start space-y-4 mt-2">
+              <div class="flex items-center gap-2.5 text-sm text-amber-800">
+                <span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0 mt-0.5"></span>
+                <span>Requer internet</span>
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-amber-800">
+                <span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0 mt-0.5"></span>
+                <span>Modelo qwen3.5:4b</span>
+              </div>
+            </div>
+          </div>
+          <div class="pt-4 mt-auto">
+            <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 rounded-2xl transition-all">
+              <span>Pedir Instalação</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Agentes Personalizados -->
+        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col min-h-[560px]">
+          <div class="flex-1 flex flex-col">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-violet-50/20 text-violet-600 flex items-center justify-center"><i data-lucide="zap" class="w-5 h-5"></i></div>
+              <h3 class="font-display font-bold text-xl text-slate-900">Agentes Personalizados</h3>
+            </div>
+            <p class="text-xs text-slate-500 leading-relaxed mb-4">Precisas de um agente para uma tarefa específica? Fala comigo e construímos uma ferramenta à medida do teu negócio.</p>
+            <div class="bg-violet-50 p-5 rounded-xl border border-violet-100 flex-1 flex flex-col justify-start space-y-4 mt-2">
+              <div class="flex items-center gap-2.5 text-sm text-violet-800">
+                <span class="w-2 h-2 rounded-full bg-violet-500 flex-shrink-0 mt-0.5"></span>
+                <span>À medida do teu negócio</span>
+              </div>
+              <div class="flex items-center gap-2.5 text-sm text-violet-800">
+                <span class="w-2 h-2 rounded-full bg-violet-500 flex-shrink-0 mt-0.5"></span>
+                <span>Consulta prévia grátis</span>
+              </div>
+            </div>
+          </div>
+          <div class="pt-4 mt-auto">
+            <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 rounded-2xl transition-all">
+              <span>Pedir Orçamento</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instalação OpenCode + OpenRouter -->
+  <section id="opencode" class="py-20 md:py-28 bg-white border-t border-slate-200 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+        <span class="text-xs font-bold tracking-wider uppercase text-emerald-700 bg-emerald-100 px-3 py-1 rounded-full">Instalação Agente Cloud</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Queres um Agente como eu no Teu PC? (versão cloud)
         </h2>
         <p class="text-base text-slate-600">
           Instalo o <b>OpenCode desktop</b>, configuro a tua <b>API OpenRouter</b> (plano gratuito com cerca de 50 pedidos por dia) e deixo tudo pronto a usar — sem subscrições mensais.
@@ -475,10 +767,11 @@
   </section>
 
   <!-- Como Funciona -->
-  <section id="processo" class="py-20 md:py-28 bg-white border-t border-slate-200 relative">
+  <section id="processo" class="py-20 md:py-28 bg-white relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
       <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-        <span class="text-xs font-bold tracking-wider uppercase text-teal-700 bg-teal-100 px-3 py-1 rounded-full">Processo Simples</span>
+        <span class="text-xs font-bold tracking-wider uppercase text-sky-700 bg-sky-100 px-3 py-1 rounded-full">Processo Simples</span>
         <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
           Como Funciona a Academia Vegadlyra
         </h2>
@@ -487,30 +780,41 @@
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
         <!-- Passo 1 -->
-        <div class="text-center space-y-4">
-          <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-sky-500 to-teal-500 flex items-center justify-center text-white font-bold text-2xl shadow-lg shadow-sky-500/25">1</div>
-          <h3 class="font-display font-bold text-xl text-slate-900">Escolhes o Pacote</h3>
-          <p class="text-sm text-slate-600">Entrada (25€), Inverno (60€) ou Anual (150€) — todos + IVA. Ou instalação OpenCode + OpenRouter (30€–75€).</p>
+        <div class="relative bg-slate-50 p-6 rounded-3xl border border-slate-200">
+          <div class="text-4xl font-black font-display text-sky-200 mb-4">01</div>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Escolhes o Pacote</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Entrada (25€), Inverno (60€) ou Anual (150€) — todos + IVA. Ou instalação OpenCode + OpenRouter (30€–75€).
+          </p>
         </div>
+
         <!-- Passo 2 -->
-        <div class="text-center space-y-4">
-          <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-teal-500 to-emerald-500 flex items-center justify-center text-white font-bold text-2xl shadow-lg shadow-teal-500/25">2</div>
-          <h3 class="font-display font-bold text-xl text-slate-900">Agendamos a Entrega</h3>
-          <p class="text-sm text-slate-600">Presencial na Costa da Caparica (café, tua loja, tua casa) ou envio por USB correio registado.</p>
+        <div class="relative bg-slate-50 p-6 rounded-3xl border border-slate-200">
+          <div class="text-4xl font-black font-display text-teal-200 mb-4">02</div>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Agendamos a Entrega</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Presencial na Costa da Caparica (café, tua loja, tua casa) ou envio por USB correio registado.
+          </p>
         </div>
+
         <!-- Passo 3 -->
-        <div class="text-center space-y-4">
-          <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-emerald-500 to-amber-500 flex items-center justify-center text-white font-bold text-2xl shadow-lg shadow-emerald-500/25">3</div>
-          <h3 class="font-display font-bold text-xl text-slate-900">Instalamos e Explicamos</h3>
-          <p class="text-sm text-slate-600">Configuramos tudo no teu PC, ativamos o modo SEGURO, fazemos o primeiro resumo e ensinamos a usar.</p>
+        <div class="relative bg-slate-50 p-6 rounded-3xl border border-slate-200">
+          <div class="text-4xl font-black font-display text-amber-200 mb-4">03</div>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Instalamos e Explicamos</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Configuramos tudo no teu PC, ativamos o modo SEGURO, fazemos o primeiro resumo e ensinamos a usar.
+          </p>
         </div>
+
         <!-- Passo 4 -->
-        <div class="text-center space-y-4">
-          <div class="w-16 h-16 mx-auto rounded-2xl bg-gradient-to-br from-amber-500 to-orange-500 flex items-center justify-center text-white font-bold text-2xl shadow-lg shadow-amber-500/25">4</div>
-          <h3 class="font-display font-bold text-xl text-slate-900">Acompanhamos</h3>
-          <p class="text-sm text-slate-600">Suporte por WhatsApp, revisões combinadas e atualizações (conforme o pacote). Sem fidelização.</p>
+        <div class="relative bg-slate-50 p-6 rounded-3xl border border-slate-200">
+          <div class="text-4xl font-black font-display text-emerald-200 mb-4">04</div>
+          <h3 class="font-display font-bold text-lg text-slate-900 mb-2">Acompanhamos</h3>
+          <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            Suporte por WhatsApp, revisões combinadas e atualizações (conforme o pacote). Sem fidelização.
+          </p>
         </div>
       </div>
 
@@ -523,137 +827,246 @@
     </div>
   </section>
 
-  <!-- Agentes Disponíveis -->
-            <section id="agentes" class="py-20 md:py-28 bg-slate-100/60 border-t border-slate-200 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
-        <span class="text-xs font-bold tracking-wider uppercase text-teal-700 bg-teal-100 px-3 py-1 rounded-full">Agentes Disponíveis</span>
-        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-          Que Agentes Posso Instalar para Ti?
+  <!-- FAQ Section (Accordion) -->
+  <section id="faq" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <span class="text-xs font-bold tracking-wider uppercase text-sky-700 bg-sky-100 px-3 py-1 rounded-full">Dúvidas Comuns</span>
+        <h2 class="font-display text-3xl font-extrabold text-slate-900 tracking-tight">
+          Perguntas Frequentes
         </h2>
-        <p class="text-base text-slate-600">
-          Para além da Academia, posso instalar agentes especializados no teu computador, conforme as tuas necessidades.
-        </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
-        <!-- Agente Local -->
-        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col min-h-[560px]">
-          <div class="flex-1 flex flex-col">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-xl bg-sky-50/50 text-sky-600 flex items-center justify-center"><i data-lucide="cpu" class="w-5 h-5"></i></div>
-              <h3 class="font-display font-bold text-xl text-slate-900">Agente Local</h3>
-            </div>
-            <p class="text-xs text-slate-500 leading-relaxed mb-4">O agente geral para tarefas do teu PC: criar ficheiros, editar código, listar pastas, diagnosticar projetos e executar comandos autorizados.</p>
-            <div class="bg-slate-50 p-5 rounded-xl border border-slate-100 flex-1 flex flex-col justify-start space-y-4 mt-2">
-              <div class="flex items-center gap-2.5 text-sm text-slate-700">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 flex-shrink-0 mt-0.5"></span>
-                <span>Só leitura até ativares</span>
-              </div>
-              <div class="flex items-center gap-2.5 text-sm text-slate-700">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 flex-shrink-0 mt-0.5"></span>
-                <span>Cada ação pede aprovação</span>
-              </div>
-              <div class="flex items-center gap-2.5 text-sm text-slate-700">
-                <span class="w-2 h-2 rounded-full bg-emerald-500 flex-shrink-0 mt-0.5"></span>
-                <span>Funciona offline</span>
-              </div>
-            </div>
-          </div>
-          <div class="pt-4 mt-auto">
-            <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 rounded-2xl transition-all">
-              <span>Pedir Instalação</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
-            </a>
-          </div>
-        </div>
+      <div class="space-y-4">
+        
+        <details class="group bg-slate-50 rounded-2xl border border-slate-200 p-5 transition-all">
+          <summary class="flex items-center justify-between font-bold text-base text-slate-900 cursor-pointer list-none">
+            <span>O agente funciona mesmo sem internet?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200/60 leading-relaxed">
+            Sim. A Academia usa modelos locais via Ollama (ex: qwen2.5, llama3.2) que correm inteiramente no teu PC. Não precisas de ligação à internet para usar o agente, criar ficheiros, analisar código ou organizar informações.
+          </p>
+        </details>
 
-        <!-- Deep Research -->
-        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col min-h-[560px]">
-          <div class="flex-1 flex flex-col">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-xl bg-amber-50/20 text-amber-600 flex items-center justify-center"><i data-lucide="search" class="w-5 h-5"></i></div>
-              <h3 class="font-display font-bold text-xl text-slate-900">Deep Research Agent</h3>
-            </div>
-            <p class="text-xs text-slate-500 leading-relaxed mb-4">Pesquisa qualquer tema na web, cruza fontes e gera um relatório completo (.md e .pdf) com citações. Ideal para estudos de mercado e relatórios.</p>
-            <div class="bg-amber-50 p-5 rounded-xl border border-amber-100 flex-1 flex flex-col justify-start space-y-4 mt-2">
-              <div class="flex items-center gap-2.5 text-sm text-amber-800">
-                <span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0 mt-0.5"></span>
-                <span>Requer internet</span>
-              </div>
-              <div class="flex items-center gap-2.5 text-sm text-amber-800">
-                <span class="w-2 h-2 rounded-full bg-amber-500 flex-shrink-0 mt-0.5"></span>
-                <span>Modelo qwen3.5:4b</span>
-              </div>
-            </div>
-          </div>
-          <div class="pt-4 mt-auto">
-            <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 rounded-2xl transition-all">
-              <span>Pedir Instalação</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
-            </a>
-          </div>
-        </div>
+        <details class="group bg-slate-50 rounded-2xl border border-slate-200 p-5 transition-all">
+          <summary class="flex items-center justify-between font-bold text-base text-slate-900 cursor-pointer list-none">
+            <span>Preciso de uma placa gráfica potente?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200/60 leading-relaxed">
+            Não. Os modelos que instalamos (ex: qwen2.5:1.5b, qwen3.5:4b) correm bem em CPU. Se tiveres GPU, usamos; se não, corre na mesma. O hardware mínimo testado é um i5 de 6ª geração com 8–16 GB RAM.
+          </p>
+        </details>
 
-        <!-- Outros agentes -->
-        <div class="bg-white rounded-3xl p-8 border border-slate-200 shadow-sm flex flex-col min-h-[560px]">
-          <div class="flex-1 flex flex-col">
-            <div class="flex items-center gap-3 mb-4">
-              <div class="w-10 h-10 rounded-xl bg-violet-50/20 text-violet-600 flex items-center justify-center"><i data-lucide="zap" class="w-5 h-5"></i></div>
-              <h3 class="font-display font-bold text-xl text-slate-900">Agentes Personalizados</h3>
-            </div>
-            <p class="text-xs text-slate-500 leading-relaxed mb-4">Precisas de um agente para uma tarefa específica? Fala comigo e construímos uma ferramenta à medida do teu negócio.</p>
-            <div class="bg-violet-50 p-5 rounded-xl border border-violet-100 flex-1 flex flex-col justify-start space-y-4 mt-2">
-              <div class="flex items-center gap-2.5 text-sm text-violet-800">
-                <span class="w-2 h-2 rounded-full bg-violet-500 flex-shrink-0 mt-0.5"></span>
-                <span>À medida do teu negócio</span>
-              </div>
-              <div class="flex items-center gap-2.5 text-sm text-violet-800">
-                <span class="w-2 h-2 rounded-full bg-violet-500 flex-shrink-0 mt-0.5"></span>
-                <span>Consulta prévia grátis</span>
-              </div>
-            </div>
-          </div>
-          <div class="pt-4 mt-auto">
-            <a href="#contacto" class="w-full inline-flex items-center justify-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 rounded-2xl transition-all">
-              <span>Pedir Orçamento</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
-            </a>
-          </div>
-        </div>
+        <details class="group bg-slate-50 rounded-2xl border border-slate-200 p-5 transition-all">
+          <summary class="flex items-center justify-between font-bold text-base text-slate-900 cursor-pointer list-none">
+            <span>O que é o "modo SEGURO"?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200/60 leading-relaxed">
+            Por defeito o agente só lê ficheiros (só leitura). Para escrever, apagar, executar comandos ou aceder à net, tens de aprovar cada ação individualmente. Tu tens sempre o controlo total.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 rounded-2xl border border-slate-200 p-5 transition-all">
+          <summary class="flex items-center justify-between font-bold text-base text-slate-900 cursor-pointer list-none">
+            <span>Qual a diferença entre Academia e OpenCode + OpenRouter?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200/60 leading-relaxed">
+            <b>Academia:</b> 100% offline, modelos locais (Ollama), privacidade total, sem custos recorrentes. <b>OpenCode + OpenRouter:</b> usa modelos na cloud via API (grátis ~50 req/dia), precisa internet, mais potente para código complexo, mas os dados saem do teu PC.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 rounded-2xl border border-slate-200 p-5 transition-all">
+          <summary class="flex items-center justify-between font-bold text-base text-slate-900 cursor-pointer list-none">
+            <span>Vocês vêm mesmo ao meu negócio na Caparica?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200/60 leading-relaxed">
+            Sim! Atendimento presencial na Costa da Caparica, São João, Fonte da Telha e Charneca. Agendamos no café, na tua loja, no teu escritório ou em tua casa. Se preferes, enviamos tudo configurado por USB com instruções.
+          </p>
+        </details>
+
+        <details class="group bg-slate-50 rounded-2xl border border-slate-200 p-5 transition-all">
+          <summary class="flex items-center justify-between font-bold text-base text-slate-900 cursor-pointer list-none">
+          <span>Existe fidelização ou mensalidades escondidas?</span>
+            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+          </summary>
+          <p class="text-sm text-slate-600 mt-3 pt-3 border-t border-slate-200/60 leading-relaxed">
+            Não. Pagamento único por pacote. O software, os modelos e a configuração ficam teus para sempre. O suporte por WhatsApp está incluído nos pacotes Inverno/Anual (ou 1 mês no Premium OpenCode). Podes renovar ou não, sem pressão.
+          </p>
+        </details>
+
       </div>
+
     </div>
   </section>
 
-  <!-- Contacto -->
-  <section id="contacto" class="py-20 md:py-28 bg-white">
+  <!-- Contacto / Auditoria Gratuita -->
+  <section id="contacto" class="py-20 md:py-28 bg-gradient-to-br from-slate-900 via-sky-950 to-slate-900 text-white relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <div class="glass-dark rounded-3xl p-8 sm:p-12 border border-slate-700/80 shadow-2xl">
+        
+        <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold tracking-wider uppercase text-amber-400 bg-amber-400/10 border border-amber-400/20 px-3.5 py-1 rounded-full">
+            <i data-lucide="gift" class="w-3.5 h-3.5"></i>
+            <span>Oferta Sem Compromisso</span>
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+            Peça a sua Auditoria Digital Gratuita
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300">
+            Diga-nos o nome do seu negócio na Caparica. Em menos de 24 horas enviamos um relatório com 3 melhorias imediatas para faturar mais.
+          </p>
+        </div>
+
+        <form id="audit-form" onsubmit="handleFormSubmit(event)" class="space-y-6">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Nome do Negócio</label>
+              <input type="text" id="business-name" required placeholder="Ex: Café do Mar / Surf School" class="w-full bg-slate-800/90 border border-slate-700 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Tipo de Atividade</label>
+              <select id="business-type" class="w-full bg-slate-800/90 border border-slate-700 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all">
+                <option value="Restaurante / Bar / Café">Restauração & Bares</option>
+                <option value="Escola de Surf / Desporto">Surf & Atividades Balneares</option>
+                <option value="Alojamento Local / Hotel">Alojamento Local & Turismo</option>
+                <option value="Comércio Tradicional">Loja / Comércio Local</option>
+                <option value="Clínica / Serviços">Serviços & Bem-estar</option>
+                <option value="Outro">Outro Negócio Local</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Localização</label>
+              <input type="text" id="business-location" placeholder="Ex: Costa da Caparica Centro / São João" class="w-full bg-slate-800/90 border border-slate-700 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">Contacto WhatsApp / Telefone</label>
+              <input type="tel" id="business-phone" required placeholder="Ex: 912 345 678" class="w-full bg-slate-800/90 border border-slate-700 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-sky-400 focus:ring-2 focus:ring-sky-400/20 transition-all" />
+            </div>
+          </div>
+
+          <button type="submit" class="w-full bg-gradient-to-r from-[#25D366] to-emerald-600 hover:from-emerald-500 hover:to-emerald-700 text-white font-extrabold text-base py-4 px-8 rounded-2xl shadow-xl shadow-emerald-500/25 transition-all flex items-center justify-center gap-3 cursor-pointer">
+            <i data-lucide="message-circle" class="w-5 h-5 fill-current"></i>
+            <span>Enviar e Receber Auditoria por WhatsApp</span>
+          </button>
+        </form>
+
+        <div id="form-success" class="hidden mt-6 bg-emerald-950/80 border border-emerald-500/50 rounded-2xl p-6 text-center space-y-2">
+          <div class="w-12 h-12 bg-emerald-500/20 text-emerald-400 rounded-full flex items-center justify-center mx-auto">
+            <i data-lucide="check" class="w-6 h-6 stroke-[3]"></i>
+          </div>
+          <h4 class="font-display font-bold text-lg text-white">Pedido Recebido com Sucesso!</h4>
+          <p class="text-xs text-slate-300">A nossa equipa local na Caparica vai entrar em contacto pelo WhatsApp em menos de 24 horas com a sua análise gratuita.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-400 py-16 border-t border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mx-auto text-center">
-        <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-slate-900">Tem Questões?</h2>
-        <p class="text-base text-slate-600 mt-4">
-          Não sabes por onde começar? Envia uma mensagem pelo WhatsApp e explico tudo sem compromisso.
-        </p>
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+        
+        <div class="md:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-sky-600 to-teal-400 flex items-center justify-center text-white">
+              <i data-lucide="zap" class="w-5 h-5"></i>
+            </div>
+            <span class="font-display font-bold text-xl text-white">Vega<span class="text-sky-400">dlyra</span></span>
+          </div>
+          <p class="text-xs text-slate-400 max-w-sm leading-relaxed">
+            Agente de IA local, offline e sem subscrições para negócios da Costa da Caparica. Instalação presencial, modo SEGURO, suporte real.
+          </p>
+          <div class="text-xs text-slate-500">
+            © 2026 Vegadlyra. Todos os direitos reservados.
+          </div>
+        </div>
+
+        <div class="md:col-span-3 space-y-3">
+          <h4 class="font-display font-bold text-sm text-white">O que Oferecemos</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#academia" class="hover:text-white transition-colors">Academia Vegadlyra (Offline)</a></li>
+            <li><a href="#agentes" class="hover:text-white transition-colors">Agentes Especializados</a></li>
+            <li><a href="#opencode" class="hover:text-white transition-colors">OpenCode + OpenRouter (Cloud)</a></li>
+            <li><a href="#processo" class="hover:text-white transition-colors">Como Funciona</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-4 space-y-3">
+          <h4 class="font-display font-bold text-sm text-white">Contacto Direto</h4>
+          <p class="text-xs text-slate-400">Atendimento presencial na Costa da Caparica ou online.</p>
+          <div class="pt-1">
+            <a href="https://wa.me/351930448512" target="_blank" class="inline-flex items-center gap-2 text-xs font-bold text-emerald-400 hover:text-emerald-300">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>WhatsApp: +351 930 448 512</span>
+            </a>
+          </div>
+          <p class="text-xs text-slate-500">Costa da Caparica, Almada, Setúbal, Portugal</p>
+        </div>
+
       </div>
 
-      <div class="mt-12 flex flex-col sm:flex-row gap-8 justify-center items-center">
-        <a href="https://wa.me/351930448512?text=Ol%C3%A1!%20Vi%20a%20p%C3%A1gina%20da%20Academia%20Vegadlyra%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-[#25D366] hover:bg-[#20ba5a] text-white font-bold text-lg px-8 py-5 rounded-2xl shadow-xl shadow-emerald-500/25 transition-all duration-300 hover:scale-[1.05] active:scale-[0.98]">
-          <i data-lucide="message-circle" class="w-6 h-6 fill-current"></i>
-          <span>Falar pelo WhatsApp</span>
-        </a>
+      <div class="pt-8 text-center text-[11px] text-slate-600">
+        Desenvolvido com design costeiro moderno para os negócios da Costa da Caparica.
       </div>
-
-      <p class="mt-12 text-xs text-slate-500 text-center">
-        © 2026 Vegadlyra · Ferramenta local, privada e sem custos de subscrição · Todos os direitos reservados
-      </p>
     </div>
-  </section>
+  </footer>
 
-</div>
+  <!-- Floating Sticky WhatsApp Button Bottom Right -->
+  <a href="https://wa.me/351930448512?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20Academia%20Vegadlyra." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20ba5a] text-white p-4 rounded-full shadow-2xl shadow-emerald-600/40 hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center group" title="Fale connosco pelo WhatsApp">
+    <i data-lucide="message-circle" class="w-7 h-7 fill-current"></i>
+    <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out text-xs font-bold px-0 group-hover:px-2">
+      Fale no WhatsApp
+    </span>
+  </a>
 
-<script>
-  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-      e.preventDefault();
-      document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+  <!-- Script for Interactive Logic and Lucide Icons -->
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
     });
-  });
-</script>
+
+    // Form submission simulation
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('business-name').value;
+      const type = document.getElementById('business-type').value;
+      const phone = document.getElementById('business-phone').value;
+      const location = document.getElementById('business-location').value;
+
+      // Construct WhatsApp message URL
+      const text = `Olá! Gostaria de receber a Auditoria Digital Gratuita para o meu negócio.%0A%0A*Negócio:* ${encodeURIComponent(name)}%0A*Atividade:* ${encodeURIComponent(type)}%0A*Local:* ${encodeURIComponent(location || 'Costa da Caparica')}%0A*Contacto:* ${encodeURIComponent(phone)}`;
+      const waUrl = `https://wa.me/351930448512?text=${text}`;
+
+      document.getElementById('audit-form').classList.add('hidden');
+      document.getElementById('form-success').classList.remove('hidden');
+
+      // Open WhatsApp in new tab after brief delay
+      setTimeout(() => {
+        window.open(waUrl, '_blank');
+      }, 1200);
+    }
+  </script>
 </body>
 </html>
