@@ -1,0 +1,37 @@
+{
+  "name": "Vegadlyra — Academia Digital",
+  "short_name": "Vegadlyra",
+  "description": "Agente de IA local, Academia Digital e agentes especializados para negócios locais. Sem subscrições.",
+  "lang": "pt-PT",
+  "dir": "ltr",
+  "start_url": "/academia.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f5132",
+  "icons": [
+    {
+      "src": "/favicon-64.png",
+      "sizes": "64x64",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
