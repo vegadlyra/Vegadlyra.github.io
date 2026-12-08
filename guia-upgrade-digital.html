@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="pt-PT" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+<link rel="apple-touch-icon" href="/favicon-512.png">
+<title>Guia de Upgrade Digital | Vegadlyra - Costa da Caparica</title>
+<meta name="description" content="Guia prático de upgrade digital para habitantes da Costa da Caparica. Como está, como pode ficar e primeiros passos para usar melhor o telemóvel, Google, WhatsApp, computador e ferramentas simples.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vegadlyra.github.io/guia-upgrade-digital.html">
+<meta property="og:title" content="Guia de Upgrade Digital - Vegadlyra">
+<meta property="og:description" content="Para qualquer habitante da Costa da Caparica que quer dar o salto digital com calma: dores comuns, como está, como pode ficar e ferramentas simples.">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:image" content="https://vegadlyra.github.io/preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vegadlyra - Guia de Upgrade Digital na Costa da Caparica">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Guia de Upgrade Digital - Vegadlyra">
+<meta name="twitter:description" content="Guia prático para habitantes da Costa da Caparica: como está, como pode ficar e primeiros passos digitais.">
+<meta name="twitter:image" content="https://vegadlyra.github.io/preview.png">
+<meta name="theme-color" content="#0B223D">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --font-display:'Outfit',ui-sans-serif,system-ui,sans-serif;
+  --font-body:'Plus Jakarta Sans',ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --ocean-950:#061426;--ocean-900:#0B223D;--ocean-800:#10375C;
+  --sky:#0284C7;--sky-l:#0EA5E9;--teal:#14B8A6;--teal-d:#0d9488;--amber:#F59E0B;
+  --bg:#FAFCFE;--card:#ffffff;--ink:#0F172A;--text:#1E293B;--muted:#475569;--soft:#64748B;
+  --line:#E2E8F0;--sky-50:#F0F9FF;--sky-100:#E0F2FE;--sky-200:#BAE6FD;--teal-50:#ECFDF5;
+  --wa:#25D366;
+  --shadow-sm:0 1px 2px rgba(15,23,42,.06),0 4px 14px -6px rgba(15,23,42,.10);
+  --shadow-md:0 2px 4px rgba(15,23,42,.04),0 12px 32px -12px rgba(2,132,199,.28);
+  --shadow-lg:0 4px 8px rgba(15,23,42,.04),0 24px 48px -20px rgba(2,132,199,.35);
+}
+*{box-sizing:border-box}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--sky);text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:14px;padding:14px 0}
+.brand-link{display:flex;align-items:center;gap:14px;color:inherit;text-decoration:none}
+.mark{width:42px;height:42px;border-radius:14px;flex:none;background:linear-gradient(135deg,#0284C7 0%,#14B8A6 55%,#F59E0B 100%);color:#fff;display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:21px;line-height:1;box-shadow:0 8px 20px -8px rgba(2,132,199,.65)}
+.brand-txt b{display:block;font-family:var(--font-display);font-weight:800;font-size:20px;letter-spacing:-.015em;color:var(--ink);line-height:1.15}
+.brand-txt span{display:block;font-size:10.5px;letter-spacing:.16em;color:var(--soft);text-transform:uppercase;margin-top:3px;font-weight:600}
+.nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+.nav a{font-size:13px;font-weight:700;color:var(--muted)}
+.nav a:hover{color:var(--sky)}
+.hero{position:relative;padding:76px 0 66px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#F0F9FF 0%,#FAFCFE 62%,#FAFCFE 100%);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#0EA5E9 1px,transparent 1px);background-size:32px 32px;opacity:.10}
+.hero::after{content:"";position:absolute;width:620px;height:620px;right:-220px;top:-260px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(20,184,166,.16),rgba(20,184,166,0) 68%)}
+.hero .wrap{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;background:linear-gradient(90deg,#F0F9FF,#ECFDF5);border:1px solid var(--sky-200);color:#0369a1;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;padding:8px 15px;border-radius:999px;box-shadow:var(--shadow-sm)}
+h1{font-family:var(--font-display);font-size:clamp(34px,5.2vw,58px);line-height:1.06;margin:0 0 22px;max-width:940px;font-weight:800;letter-spacing:-.025em;color:var(--ink)}
+h1 em{font-style:normal;background:linear-gradient(90deg,#0284C7 0%,#0d9488 52%,#F59E0B 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;line-height:1.72;color:var(--muted);max-width:820px;margin:0 0 28px}
+.hero-points{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px;padding:0;list-style:none}
+.hero-points li{margin:0;padding:8px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--text);font-size:13px;font-weight:700}
+.hero-points li::before{display:none}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:14px;padding:15px 28px;font-family:var(--font-body);font-weight:800;font-size:15.5px;text-decoration:none;transition:transform .15s ease,box-shadow .2s ease,filter .2s ease;border:0}
+.btn-primary{background:linear-gradient(135deg,#0284C7,#0d9488);color:#fff;box-shadow:0 12px 28px -10px rgba(2,132,199,.65)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 18px 36px -12px rgba(2,132,199,.7)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:var(--shadow-sm)}
+.btn-ghost:hover{transform:translateY(-1px);border-color:var(--sky-200)}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:76px 0}
+section.tinted{background:#F7FAFC;border-top:1px solid #EEF2F7;border-bottom:1px solid #EEF2F7}
+h2{font-family:var(--font-display);font-size:clamp(27px,3.4vw,40px);line-height:1.15;margin:0 0 12px;letter-spacing:-.02em;font-weight:800;color:var(--ink)}
+.sub{color:var(--muted);margin:0 0 38px;max-width:840px;font-size:16.5px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{position:relative;background:linear-gradient(160deg,#ffffff 0%,#F7FBFE 100%);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--sky-200)}
+.card.top{border:2px solid var(--sky);box-shadow:var(--shadow-lg);overflow:hidden}
+.card.top::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,#0284C7,#14B8A6,#34D399)}
+.tag{align-self:flex-start;background:var(--sky-50);color:#0369a1;border:1px solid var(--sky-200);font-size:10.5px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;padding:5px 11px;border-radius:999px}
+.card h3{font-family:var(--font-display);font-size:20px;line-height:1.3;margin:0;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.when{font-size:13px;color:#0f766e;background:var(--teal-50);border-left:3px solid var(--teal);padding:9px 13px;border-radius:0 10px 10px 0;font-weight:500}
+ul{list-style:none;margin:0;padding:0;color:var(--muted);font-size:14.5px}
+li{position:relative;padding-left:25px;margin-bottom:9px;line-height:1.6}
+li::before{content:"";position:absolute;left:2px;top:.55em;width:11px;height:6px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg) translateY(-1px)}
+li strong{color:var(--ink);font-weight:700}
+.note{color:var(--soft);font-size:13px;margin:auto 0 0;padding-top:14px;border-top:1px dashed var(--line);line-height:1.6}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:22px}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px 24px 24px;box-shadow:var(--shadow-sm)}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:22px;width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font-family:var(--font-display);font-weight:800;font-size:15px;color:#fff;background:linear-gradient(135deg,#0284C7,#14B8A6);box-shadow:0 8px 18px -8px rgba(2,132,199,.8)}
+.step b{display:block;font-family:var(--font-display);font-size:17px;color:var(--ink);margin:14px 0 7px;font-weight:700}
+.step p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.65}
+.callout{background:linear-gradient(135deg,#F0F9FF 0%,#ECFDF5 100%);border:1px solid var(--sky-200);border-radius:26px;padding:32px 34px;box-shadow:var(--shadow-sm)}
+.callout p{margin:0 0 14px;color:#334155;font-size:15.5px;line-height:1.7}
+.callout p:last-child{margin-bottom:0}
+.callout strong{color:var(--ink);font-weight:800}
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow-md);-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;min-width:760px;font-size:14.5px}
+thead th{background:linear-gradient(90deg,#0284C7,#0d9488);color:#fff;text-align:left;font-family:var(--font-display);font-weight:700;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;padding:14px 18px;white-space:nowrap}
+tbody td{padding:14px 18px;border-bottom:1px solid #EEF2F7;color:var(--muted);vertical-align:top;line-height:1.55}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even){background:#F8FBFE}
+tbody td:first-child{color:var(--ink);font-weight:700;white-space:nowrap}
+.tbl-note{font-size:13px;color:var(--soft);margin:16px 0 0;line-height:1.6}
+.cta{position:relative;text-align:center;padding:82px 0 86px;border:0;overflow:hidden;background:linear-gradient(135deg,#0F172A 0%,#082F49 52%,#0F172A 100%)}
+.cta::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(255,255,255,.55) .8px,transparent .8px);background-size:34px 34px;opacity:.06}
+.cta .wrap{position:relative;z-index:1}
+.cta h2{color:#fff}
+.cta .sub{color:#CBD5E1;margin-left:auto;margin-right:auto;text-align:center}
+.wa{display:inline-flex;align-items:center;gap:12px;border-radius:16px;background:linear-gradient(135deg,#25D366,#059669);color:#fff;font-weight:800;font-size:17px;text-decoration:none;padding:17px 32px;box-shadow:0 16px 34px -12px rgba(37,211,102,.65);transition:transform .15s ease,box-shadow .2s ease,filter .2s ease}
+.wa:hover{transform:translateY(-2px);box-shadow:0 22px 44px -14px rgba(37,211,102,.75);filter:brightness(1.05)}
+.wa svg{width:23px;height:23px;fill:#fff;flex:none}
+.cta p{color:#94A3B8;font-size:14px;margin:18px 0 0}
+.cta p a{color:#7DD3FC;font-weight:700}
+footer{padding:34px 0;color:var(--soft);font-size:13px;text-align:center;background:#fff;border-top:1px solid var(--line)}
+footer b{color:var(--ink);font-weight:800;font-family:var(--font-display)}
+@media (max-width:640px){.hero{padding:54px 0 46px} section{padding:52px 0} .card{padding:22px} .callout{padding:24px 22px} .cta{padding:60px 0 64px} h1{font-size:clamp(30px,8vw,40px)} .nav{display:none}}
+@media print{body{background:#fff;color:#111} header.site{position:static} .card,.step,.callout{background:#fff;border-color:#999;box-shadow:none} .cta{background:#fff} .cta h2,.cta .sub,.cta p{color:#111} .wa{background:#25D366;color:#fff}}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <a class="brand-link" href="/" aria-label="Vegadlyra início">
+        <div class="mark">V</div>
+        <div class="brand-txt"><b>Vegadlyra</b><span>AI Natives &bull; Costa da Caparica</span></div>
+      </a>
+      <nav class="nav" aria-label="Navegação">
+        <a href="/">Serviços</a>
+        <a href="/academia.html">Academia</a>
+        <a href="#dores">Situações</a>
+        <a href="#ferramentas">Ferramentas</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Guia prático &bull; Costa da Caparica &bull; para qualquer habitante</p>
+      <h1>Upgrade digital, <em>sem complicar</em>.</h1>
+      <p class="lead">Este guia é para quem vive ou trabalha na Costa da Caparica e sente que a tecnologia anda mais depressa do que o dia a dia. Não é preciso ser empresa grande nem perceber de informática. O objetivo é simples: ver onde estás, perceber onde podes chegar e dar o próximo passo com calma.</p>
+      <ul class="hero-points" aria-label="Pontos principais">
+        <li>Telemóvel</li>
+        <li>Google e Maps</li>
+        <li>WhatsApp</li>
+        <li>Computador</li>
+        <li>Documentos e fotos</li>
+        <li>Ferramentas simples</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://wa.me/351930448512?text=Ol%C3%A1%20Artur%2C%20vi%20o%20Guia%20de%20Upgrade%20Digital%20e%20gostava%20de%20perceber%20por%20onde%20come%C3%A7ar." target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn btn-ghost" href="#passos">Ver primeiros passos</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="passos">
+    <div class="wrap">
+      <h2>Por onde começar</h2>
+      <p class="sub">Um upgrade digital não é “mudar tudo”. É escolher uma coisa que te trava, resolver bem e só depois passar à próxima.</p>
+      <div class="steps">
+        <div class="step"><b>Escolhe uma dor</b><p>O que te faz perder tempo? Não te encontram? Não consegues responder? Perdes documentos? Começa por aí.</p></div>
+        <div class="step"><b>Vê o que já existe</b><p>Muitas vezes a solução já está no teu telemóvel ou numa conta gratuita. Falta configurar e ganhar rotina.</p></div>
+        <div class="step"><b>Faz um passo pequeno</b><p>Um perfil atualizado, um botão de WhatsApp, uma pasta organizada ou uma resposta automática já fazem diferença.</p></div>
+        <div class="step"><b>Mantém simples</b><p>A melhor ferramenta é a que consegues usar amanhã sem ajuda. Se complica, não é upgrade — é peso.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dores" class="tinted">
+    <div class="wrap">
+      <h2>Situações comuns: como está &rarr; como pode ficar</h2>
+      <p class="sub">Exemplos reais do dia a dia. Alguns são de negócio local, outros servem para qualquer pessoa. O padrão é o mesmo: perceber o ponto de partida e o próximo passo possível.</p>
+      <div class="grid">
+
+        <article class="card">
+          <span class="tag">Descoberta</span>
+          <h3>“Não me encontram”</h3>
+          <div class="when"><strong>Como está:</strong> quem procura o teu nome ou serviço no Google não encontra informação certa. Morada, horário, telefone ou fotos estão em falta ou desatualizados.</div>
+          <ul>
+            <li><strong>Como pode ficar:</strong> perfil Google/Maps completo, com horário, contactos, fotos reais e forma clara de falar contigo.</li>
+            <li><strong>Primeiro passo:</strong> confirmar nome, telefone, horário e área de serviço; reclamar ou criar o perfil.</li>
+            <li><strong>Ferramentas:</strong> Google Business Profile, Google Maps, câmara do telemóvel.</li>
+          </ul>
+          <p class="note">Bom para: lojas, cafés, prestadores de serviços, projetos locais e profissionais independentes.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag">Clareza</span>
+          <h3>“Veem, mas não percebem”</h3>
+          <div class="when"><strong>Como está:</strong> a informação existe, mas está confusa: menu em foto com reflexos, preço difícil de ler, site lento, texto espalhado por mensagens.</div>
+          <ul>
+            <li><strong>Como pode ficar:</strong> em 10 segundos no telemóvel percebe-se o que fazes, quanto custa (ou desde quando), onde estás e como contactar.</li>
+            <li><strong>Primeiro passo:</strong> colocar a informação essencial num só sítio: quem és, o que fazes, contacto e horário.</li>
+            <li><strong>Ferramentas:</strong> página simples, Google Docs/Notion para rascunho, QR Code, PageSpeed, Squoosh.</li>
+          </ul>
+          <p class="note">Bom para: menus, preçários, serviços, eventos, atividades e páginas pessoais.</p>
+        </article>
+
+        <article class="card top">
+          <span class="tag">Contacto</span>
+          <h3>“Querem falar comigo, mas desistem”</h3>
+          <div class="when"><strong>Como está:</strong> as pessoas até têm interesse, mas não sabem como pedir, reservar ou tirar uma dúvida. Chamadas perdidas, mensagens sem resposta, links confusos.</div>
+          <ul>
+            <li><strong>Como pode ficar:</strong> um botão claro de WhatsApp/telefone/formulário, com mensagem pronta e expectativa de resposta.</li>
+            <li><strong>Primeiro passo:</strong> decidir quem responde e criar um contacto único e visível.</li>
+            <li><strong>Ferramentas:</strong> WhatsApp Business, link wa.me, Google Forms, Calendly/Cal.com quando houver marcações.</li>
+          </ul>
+          <p class="note">Regra de ouro: só abrir um canal se houver alguém para o manter.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag">Rotina</span>
+          <h3>“Repito a mesma coisa todos os dias”</h3>
+          <div class="when"><strong>Como está:</strong> respondes às mesmas perguntas, copias dados à mão, confirmas horários manualmente ou perdes pedidos em conversas.</div>
+          <ul>
+            <li><strong>Como pode ficar:</strong> uma tarefa repetida passa a acontecer sozinha: resposta automática, formulário, registo em folha ou confirmação.</li>
+            <li><strong>Primeiro passo:</strong> escolher uma só tarefa repetida e automatizar apenas essa.</li>
+            <li><strong>Ferramentas:</strong> WhatsApp Business, Google Forms + Sheets, Make, Zapier, n8n.</li>
+          </ul>
+          <p class="note">Automação não é robô complicado. É tirar trabalho repetido das mãos.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag">Organização</span>
+          <h3>“Tenho tudo espalhado”</h3>
+          <div class="when"><strong>Como está:</strong> fotos no telemóvel, documentos no WhatsApp, contactos em papéis, notas em vários sítios. Quando precisas, não encontras.</div>
+          <ul>
+            <li><strong>Como pode ficar:</strong> uma estrutura simples por pastas, nomes claros e um sítio principal para notas e documentos.</li>
+            <li><strong>Primeiro passo:</strong> criar 4 pastas: Documentos, Fotos, Clientes/Projetos, Pessoal. Depois nomear bem os ficheiros.</li>
+            <li><strong>Ferramentas:</strong> Google Drive, pastas do PC/telemóvel, Notion, Trello, Google Sheets.</li>
+          </ul>
+          <p class="note">Organizar é um upgrade digital invisível, mas poupa horas.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag">Confiança</span>
+          <h3>“Tenho medo de estragar ou de ser enganado”</h3>
+          <div class="when"><strong>Como está:</strong> evitas mexer por medo de apagar algo, cair em burla, carregar no sítio errado ou não perceber o que estás a aceitar.</div>
+          <ul>
+            <li><strong>Como pode ficar:</strong> saber o básico: confirmar links, usar passwords fortes, guardar cópias e pedir ajuda antes de carregar “ok”.</li>
+            <li><strong>Primeiro passo:</strong> ativar verificação em dois passos nas contas importantes e fazer uma cópia dos ficheiros que interessam.</li>
+            <li><strong>Ferramentas:</strong> gestor de passwords, Google/Microsoft Authenticator, cópia de segurança, antivirus atualizado.</li>
+          </ul>
+          <p class="note">Perguntar não é falta de jeito. É a forma mais rápida de ganhar confiança.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag">Vida prática</span>
+          <h3>“Uso o telemóvel, mas só para o básico”</h3>
+          <div class="when"><strong>Como está:</strong> chamadas, mensagens e pouco mais. Coisas úteis como mapas, pagamentos, marcações, digitalização ou tradução ficam por usar.</div>
+          <ul>
+            <li><strong>Como pode ficar:</strong> usar o telemóvel como ferramenta de dia a dia: encontrar locais, guardar comprovativos, digitalizar papéis e resolver tarefas em minutos.</li>
+            <li><strong>Primeiro passo:</strong> aprender 3 ações: pesquisar no Maps, digitalizar um documento e partilhar localização/contacto.</li>
+            <li><strong>Ferramentas:</strong> Google Maps, câmara/PDF scanner, MB Way/app do banco, Google Translate, calendário.</li>
+          </ul>
+          <p class="note">Um bom upgrade pode ser só aprender a usar melhor o que já tens.</p>
+        </article>
+
+        <article class="card">
+          <span class="tag">Trabalho/estudo</span>
+          <h3>“Quero usar IA, mas não sei por onde”</h3>
+          <div class="when"><strong>Como está:</strong> ouves falar de IA, mas não sabes o que é útil, o que é seguro e o que realmente te poupa tempo.</div>
+          <ul>
+            <li><strong>Como pode ficar:</strong> usar IA para tarefas concretas: resumir texto, organizar ideias, preparar mensagens, aprender e automatizar com critério.</li>
+            <li><strong>Primeiro passo:</strong> escolher uma tarefa real (email, estudo, lista, documento) e testar com dados que não sejam sensíveis.</li>
+            <li><strong>Ferramentas:</strong> ChatGPT/Gemini/Claude para tarefas online, OpenCode/OpenRouter para trabalho com código/projetos, agente local para privacidade/offline.</li>
+          </ul>
+          <p class="note">IA é ferramenta, não piloto automático. Tu decides; ela ajuda.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+  <section id="ferramentas">
+    <div class="wrap">
+      <h2>Ferramentas simples que resolvem problemas reais</h2>
+      <p class="sub">A ferramenta certa depende do problema. O erro comum é instalar coisas a mais. Aqui fica um mapa honesto: o que serve, para quem, e quando evitar.</p>
+      <div class="table-wrap">
+        <table aria-label="Ferramentas de upgrade digital">
+          <thead>
+            <tr>
+              <th>Ferramenta</th>
+              <th>Para que serve</th>
+              <th>Bom para</th>
+              <th>Custo</th>
+              <th>Nota honesta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Google Business Profile / Maps</td><td>Ser encontrado no Google e no mapa, com horário, fotos e contacto.</td><td>Qualquer negócio ou serviço local</td><td>Grátis</td><td>É a base nº1 para presença local. Sem isto, muita gente nem te descobre.</td></tr>
+            <tr><td>WhatsApp Business</td><td>Contacto direto, mensagens rápidas, catálogo e respostas de ausência.</td><td>Quem recebe pedidos ou dúvidas</td><td>Grátis</td><td>Só vale se houver alguém para responder. Canal sem resposta piora a confiança.</td></tr>
+            <tr><td>Google Forms + Sheets</td><td>Receber pedidos/respostas e organizar numa folha automaticamente.</td><td>Inscrições, pedidos, contactos, listas</td><td>Grátis</td><td>A “primeira automação” mais simples. Resolve muito sem complicar.</td></tr>
+            <tr><td>Google Drive / Pastas no PC</td><td>Guardar e organizar documentos, fotos e ficheiros.</td><td>Qualquer pessoa</td><td>Grátis</td><td>O ganho vem da organização: nomes claros e pastas simples.</td></tr>
+            <tr><td>Notion</td><td>Notas, guias, checklists, catálogos simples e organização pessoal/equipa.</td><td>Quem quer ter tudo num sítio</td><td>Grátis / pago</td><td>Bom para organizar. Não é site público nem solução mágica; precisa de hábito.</td></tr>
+            <tr><td>Trello</td><td>Organizar tarefas em cartões (a fazer, a decorrer, feito).</td><td>Projetos pessoais ou equipas pequenas</td><td>Grátis / pago</td><td>Útil para ver trabalho. Não automatiza nada por si.</td></tr>
+            <tr><td>Calendly / Cal.com</td><td>Marcações e agendamentos sem trocas infinitas de mensagens.</td><td>Serviços, aulas, consultas</td><td>Grátis / pago</td><td>Bom quando há horários definidos. Cal.com é opção mais flexível.</td></tr>
+            <tr><td>Meta Business Suite</td><td>Gerir Instagram/Facebook, mensagens e publicações num só sítio.</td><td>Quem usa redes sociais</td><td>Grátis</td><td>Ajuda a manter presença viva sem estar sempre a saltar entre apps.</td></tr>
+            <tr><td>Canva</td><td>Criar imagens simples para redes, cartazes ou documentos.</td><td>Divulgação simples</td><td>Grátis / pago</td><td>Útil, mas usa fotos reais do teu trabalho. Não é para inventar uma imagem falsa.</td></tr>
+            <tr><td>Make / Zapier</td><td>Ligar apps entre si (ex.: formulário &rarr; folha &rarr; aviso).</td><td>Automatizar tarefas repetidas</td><td>Freemium / pago</td><td>Bom para começar rápido. Pode ficar caro se crescer muito.</td></tr>
+            <tr><td>n8n</td><td>Automação de fluxos e integrações, inclusive com IA; pode correr em servidor próprio.</td><td>Automações mais personalizadas</td><td>Grátis self-hosted / pago cloud</td><td>Potente para bastidores. Para quem não é técnico, é melhor ter alguém a montar e manter.</td></tr>
+            <tr><td>Brevo / Mailchimp</td><td>Email, confirmações e campanhas.</td><td>Quem tem contactos e quer comunicar</td><td>Grátis / pago</td><td>Só faz sentido com lista real e mensagens úteis. Não é “spam automático”.</td></tr>
+            <tr><td>PageSpeed / Squoosh / QR Code</td><td>Medir velocidade, comprimir imagens e criar QR para links.</td><td>Sites, menus, cartazes</td><td>Grátis</td><td>Pequenas correções técnicas com impacto real no telemóvel.</td></tr>
+            <tr><td>Agente local / Academia Vegadlyra</td><td>Usar IA no teu computador para aprender, organizar e produzir com mais privacidade.</td><td>Quem quer dar o salto com apoio</td><td>Conforme serviço</td><td>Bom quando queres autonomia. O importante é aprender a usar com casos reais.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="tbl-note">Nota: preços e planos das ferramentas mudam com o tempo. Antes de escolher uma ferramenta paga, confirma sempre as condições no site oficial.</p>
+    </div>
+  </section>
+
+  <section class="tinted">
+    <div class="wrap">
+      <h2>Exemplos na Costa da Caparica</h2>
+      <p class="sub">O mesmo método serve para realidades diferentes. O que muda é a peça principal — o resto adapta-se.</p>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">Restaurante / café</span>
+          <h3>Ser encontrado e receber pedidos</h3>
+          <ul>
+            <li><strong>Como está:</strong> menu em foto, telefone sem resposta na hora, perfil Google incompleto.</li>
+            <li><strong>Como pode ficar:</strong> menu legível no telemóvel, botão de WhatsApp/reserva e horário atualizado.</li>
+            <li><strong>Primeiros passos:</strong> Google Profile, ementa simples, WhatsApp Business, QR na mesa.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">Loja / retalho</span>
+          <h3>Mostrar produtos e responder rápido</h3>
+          <ul>
+            <li><strong>Como está:</strong> clientes perguntam “tem isto?” e a informação está dispersa.</li>
+            <li><strong>Como pode ficar:</strong> catálogo simples com fotos, preço e forma de reservar/levantar.</li>
+            <li><strong>Primeiros passos:</strong> Google Profile, catálogo WhatsApp, álbum de produtos, respostas rápidas.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">Serviços / marcações</span>
+          <h3>Marcar sem confusão</h3>
+          <ul>
+            <li><strong>Como está:</strong> marcações por mensagens soltas, faltas e trocas constantes de horário.</li>
+            <li><strong>Como pode ficar:</strong> lista de serviços, agenda online e lembrete automático.</li>
+            <li><strong>Primeiros passos:</strong> definir serviços/duração, criar link de marcação, lembrete 24h antes.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">Alojamento local</span>
+          <h3>Responder e informar melhor</h3>
+          <ul>
+            <li><strong>Como está:</strong> mesmas perguntas sobre check-in, Wi-Fi, regras e restaurantes.</li>
+            <li><strong>Como pode ficar:</strong> guia digital com QR, mensagens prontas e informação clara antes da chegada.</li>
+            <li><strong>Primeiros passos:</strong> guia simples, QR no alojamento, pasta com fotos e instruções.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">Habitante / família</span>
+          <h3>Ganhar autonomia digital</h3>
+          <ul>
+            <li><strong>Como está:</strong> dificuldade em tratar de documentos, marcações, fotos ou serviços online.</li>
+            <li><strong>Como pode ficar:</strong> saber fazer as tarefas essenciais no telemóvel/computador com segurança.</li>
+            <li><strong>Primeiros passos:</strong> organizar pastas, digitalizar documentos, usar Maps, guardar passwords.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">Profissional / projeto</span>
+          <h3>Trabalhar com mais método</h3>
+          <ul>
+            <li><strong>Como está:</strong> ideias boas, mas pouco tempo e ferramentas dispersas.</li>
+            <li><strong>Como pode ficar:</strong> fluxo simples para criar, organizar, publicar e responder sem caos.</li>
+            <li><strong>Primeiros passos:</strong> escolher 1 canal, 1 ferramenta de organização e 1 automação pequena.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>O que a Vegadlyra pode fazer por ti</h2>
+      <p class="sub">O apoio é prático e adaptado ao ponto onde estás. Não é um pacote imposto — é um próximo passo claro.</p>
+      <div class="callout">
+        <p><strong>Diagnóstico de 15 minutos.</strong> Olhamos para a situação real: telemóvel, Google, mensagens, site, organização ou rotina. O objetivo é perceber o que está a travar.</p>
+        <p><strong>Um passo à frente do dono.</strong> Quando possível, a melhor forma de aprender é resolver uma coisa pequena no momento, com explicação simples.</p>
+        <p><strong>Plano claro.</strong> O que fazer agora, o que pode esperar, e que ferramenta faz sentido para o teu caso — sem vender complexidade desnecessária.</p>
+        <p><strong>Implementação.</strong> Se quiseres, posso configurar ou montar a solução: presença Google, página simples, WhatsApp, ementa/preçário, automação básica ou formação com agente local.</p>
+        <p><strong>Regra importante.</strong> Não uso jargão para impressionar, não prometo resultados mágicos e não recomendo ferramentas que não consigas manter.</p>
+      </div>
+    </div>
+  </section>
+  <section class="cta" id="contacto">
+    <div class="wrap">
+      <h2>Queres perceber por onde começar?</h2>
+      <p class="sub">Diz-me o que te está a dar mais trabalho no dia a dia. A partir daí vemos o passo mais simples e útil para o teu caso.</p>
+      <a class="wa" href="https://wa.me/351930448512?text=Ol%C3%A1%20Artur%2C%20vi%20o%20Guia%20de%20Upgrade%20Digital%20e%20gostava%20de%20perceber%20por%20onde%20come%C3%A7ar." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+        <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M16 3C9.373 3 4 8.373 4 15c0 2.385.697 4.607 1.898 6.477L4.6 28.4l7.098-1.86A11.94 11.94 0 0 0 16 27c6.627 0 12-5.373 12-12S22.627 3 16 3zm0 21.6c-1.86 0-3.66-.51-5.22-1.477l-.374-.223-4.213 1.104 1.125-4.104-.245-.39A9.55 9.55 0 0 1 6.4 15c0-5.294 4.306-9.6 9.6-9.6s9.6 4.306 9.6 9.6-4.306 9.6-9.6 9.6zm5.266-7.19c-.288-.144-1.706-.842-1.97-.938-.265-.096-.458-.144-.65.144-.192.288-.746.938-.915 1.13-.168.192-.336.216-.624.072-.288-.144-1.216-.448-2.316-1.43-.856-.763-1.434-1.706-1.602-1.994-.168-.288-.018-.444.126-.588.13-.13.288-.336.432-.504.144-.168.192-.288.288-.48.096-.192.048-.36-.024-.504-.072-.144-.65-1.568-.89-2.146-.235-.565-.474-.488-.65-.497l-.554-.01c-.192 0-.504.072-.768.36-.264.288-1.008.984-1.008 2.4s1.032 2.784 1.176 2.976c.144.192 2.03 3.1 4.92 4.347.688.297 1.225.474 1.643.607.69.22 1.318.189 1.814.115.553-.083 1.706-.698 1.946-1.371.24-.674.24-1.252.168-1.371-.072-.12-.264-.192-.552-.336z"/></svg>
+        WhatsApp &middot; +351 930 448 512
+      </a>
+      <p>Vegadlyra &middot; Costa da Caparica &bull; <a href="tel:+351930448512">930 448 512</a> &bull; <a href="/">Serviços</a> &bull; <a href="/academia.html">Academia</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Vegadlyra</b> &mdash; Costa da Caparica</p>
+    <p style="margin:8px 0 0">Guia prático de upgrade digital. Sem jargão, sem promessas mágicas, um passo de cada vez.</p>
+  </div>
+</footer>
+</body>
+</html>
