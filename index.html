@@ -64,6 +64,12 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
   letter-spacing:-.015em;color:var(--ink);line-height:1.15}
 .brand-txt span{display:block;font-size:10.5px;letter-spacing:.16em;color:var(--soft);
   text-transform:uppercase;margin-top:3px;font-weight:600}
+  .brand-left{display:flex;align-items:center;gap:14px}
+  .site-nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+  .site-nav a{font-size:13px;font-weight:700;color:var(--muted);text-decoration:none}
+  .site-nav a:hover{color:var(--sky)}
+  .site-nav a[aria-current="page"]{color:var(--sky)}
+  @media (max-width:640px){.site-nav{width:100%;margin-left:0;gap:14px;padding-top:6px} .site-nav a{font-size:12px}}
 
 /* hero */
 .hero{position:relative;padding:76px 0 66px;border-bottom:1px solid var(--line);
@@ -224,8 +230,15 @@ footer b{color:var(--ink);font-weight:800;font-family:var(--font-display)}
 <body>
 <header class="site">
   <div class="wrap brand">
-    <div class="mark" aria-hidden="true">V</div>
-    <div class="brand-txt"><b>Vegadlyra</b><span>Melhoria digital prática · Costa da Caparica</span></div>
+    <div class="brand-left">
+      <div class="mark" aria-hidden="true">V</div>
+      <div class="brand-txt"><b>Vegadlyra</b><span>Melhoria digital pr&aacute;tica &bull; Costa da Caparica</span></div>
+    </div>
+    <nav class="site-nav" aria-label="Navega&ccedil;&atilde;o">
+      <a href="/" aria-current="page">Servi&ccedil;os</a>
+      <a href="/guia-upgrade-digital.html">Guia digital</a>
+      <a href="/academia.html">Academia</a>
+    </nav>
   </div>
 </header>
 
